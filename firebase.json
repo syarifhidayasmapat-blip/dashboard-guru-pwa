@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "Cara Install.mp4",
+      "code.gs",
+      "replace_script.py",
+      "*.md"
+    ]
+  }
+}
